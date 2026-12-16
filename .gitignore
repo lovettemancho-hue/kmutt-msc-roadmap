@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data: datasets are large, download them, never commit them
+data/
+*.csv
+*.parquet
+*.pcap
+*.zip
+
+# Books and papers: keep your PDFs locally, do not publish them
+library/
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
