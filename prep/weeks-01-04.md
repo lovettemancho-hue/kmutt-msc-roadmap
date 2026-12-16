@@ -5,9 +5,9 @@ These match the four "M.Sc. prep" blocks already in your Google Calendar (weekda
 Every week has the same shape:
 
 - **Goal**: what you will understand by Sunday
-- **Mon–Fri**: one task per 2-hour prep block
+- **Wed–Tue**: one task per 2-hour prep block (prep weeks run Wednesday to Tuesday, to match your calendar)
 - **Maths focus**: what to study in that week's Maths with Professor Dave blocks
-- **Saturday build**: one thing you make and push to GitHub
+- **Saturday build**: one thing you make and push to GitHub, using what you did Wednesday to Friday; Monday and Tuesday add to it
 - **Sunday review**: fill in `templates/weekly-review.md`, answer the explain-back questions out loud without notes
 
 ---
@@ -18,22 +18,22 @@ Every week has the same shape:
 
 | Day | Task (2 h) | Link |
 |---|---|---|
-| Wed 16 | Set up: install Python, VS Code, Git. Create a GitHub account folder for this repo | [The Missing Semester (Git lecture)](https://missing.csail.mit.edu) |
+| Wed 16 | Set up: install Python, VS Code, Git. Clone this repo and run `python thesis/code/label_shift_demo.py` | [The Missing Semester (Git lecture)](https://missing.csail.mit.edu) |
 | Thu 17 | Kaggle Learn **Python**, lessons 1–4 | [kaggle.com/learn](https://www.kaggle.com/learn) |
 | Fri 18 | Kaggle Learn **Python**, lessons 5–7 | same |
 | Mon 21 | Kaggle Learn **Pandas**, lessons 1–3 (create, read, index, select) | same |
-| Tue 22 | Kaggle Learn **Pandas**, lessons 4–6 (summary functions, grouping, sorting) | same |
+| Tue 22 | Kaggle Learn **Pandas**, lessons 4–6 (summary functions, grouping, sorting). Then redo Saturday's count in one line with `groupby` | same |
 
 **Maths focus: Bayes' rule.** Read Blitzstein & Hwang chapter 2 (conditional probability) at [probabilitybook.net](http://probabilitybook.net). Solve in your maths block (ask Gemini to check your working): "1% of traffic is attacks. The detector catches 95% of attacks and false-alarms on 2% of normal traffic. An alert fires. What's the chance it's a real attack?" (Answer: about 32%.)
 
-**Saturday build:** `notebooks/w01_attack_rates.ipynb`
+**Saturday build (Sat 19):** `notebooks/w01_attack_rates.ipynb`
 - Use `make_traffic()` from `thesis/code/label_shift_demo.py` to create 7 "days" with different attack rates.
-- Put them in one Pandas table with a `day` column.
-- Use `groupby("day")` to print the attack rate per day.
+- With plain Python (a loop and `sum`), print each day's number of events, number of attacks and attack rate.
+- On Tue 22, after the Pandas lessons, add a cell that does the same with `df.groupby("day")["label"].mean()` and check the numbers match.
 
 **Explain-back (Sunday, out loud):**
 1. What is a feature and what is a label? Give a network example of each.
-2. What does `df.groupby("day")["label"].mean()` calculate, and why is that the attack rate?
+2. Walk through your Saturday build step by step: how did it get each day's attack rate?
 3. Why does a 95%-accurate detector still produce mostly false alarms when attacks are rare?
 
 ---
@@ -71,7 +71,7 @@ Every week has the same shape:
 
 | Day | Task (2 h) | Link |
 |---|---|---|
-| Wed 30 | Read Keshav, **How to Read a Paper** (the three-pass method). Install Zotero | [Keshav PDF](https://www.read.seas.harvard.edu/cs161/2019/pdf/keshav16how.pdf) · [zotero.org](https://www.zotero.org) |
+| Wed 30 | Read Keshav, **How to Read a Paper** (the three-pass method). Install Zotero and add all 3 papers | [Keshav PDF](https://www.read.seas.harvard.edu/cs161/2019/pdf/keshav16how.pdf) · [zotero.org](https://www.zotero.org) |
 | Thu 31 | Paper 1, pass 1 + 2: **Saerens et al. 2002** (the EM method) | [PDF](https://dipot.ulb.ac.be/dspace/bitstream/2013/68391/1/Decaestecker_NeuralComp02.pdf) |
 | Fri 1 | Rest (New Year) | |
 | Mon 4 | Paper 2, pass 1 + 2: **Lipton et al. 2018** (BBSE) | [arXiv 1802.03916](https://arxiv.org/abs/1802.03916) |
@@ -83,12 +83,14 @@ Every week has the same shape:
 - Train a Random Forest, plot a reliability diagram with `CalibrationDisplay` from scikit-learn.
 - Calibrate it with `CalibratedClassifierCV(method="isotonic")` and plot again.
 - Guide: [scikit-learn probability calibration](https://scikit-learn.org/stable/modules/calibration)
-- Also commit your three paper notes into `thesis/notes/`.
+- Also commit your Saerens note into `thesis/notes/`. Add the Lipton and Arp notes on Mon 4 and Tue 5.
 
 **Explain-back:**
-1. In one sentence each: what problem do Saerens 2002 and Lipton 2018 solve?
-2. Name 3 of the 10 pitfalls from Arp et al. that could hurt your thesis.
+1. In one sentence: what problem does Saerens 2002 solve?
+2. What are Keshav's three passes, and what do you get from each?
 3. What does a point *below* the diagonal on a reliability diagram mean?
+
+(Lipton and Arp come after this Sunday, so their questions are in week 4's review.)
 
 ---
 
@@ -106,12 +108,13 @@ Every week has the same shape:
 
 **Maths focus: the Wilcoxon signed-rank test and EM.** In your maths block: rank the differences between two lists of F1 scores by hand (5 pairs). Read the [scipy wilcoxon docs](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html). Then walk through one EM iteration on paper with 4 scores.
 
-**Saturday build:** `notebooks/w04_mini_thesis.ipynb` with the plot from Monday and the table from Thursday.
+**Saturday build (Sat 9):** `notebooks/w04_mini_thesis.ipynb` with Thursday's results table and Friday's EM loop written from scratch. On Mon 11, add the true-vs-estimated rate plot to the same notebook.
 
 **Explain-back:**
 1. Why does EM need *calibrated* scores?
 2. In the quiet week, why is the EM estimate weakest?
 3. Explain your thesis to a non-technical friend in 60 seconds. Record it on your phone.
+4. From week 3: what does Lipton 2018 (BBSE) add beside EM, and name 3 of the 10 pitfalls from Arp et al. that could hurt your thesis.
 
 ---
 

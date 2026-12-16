@@ -2,6 +2,8 @@
 
 My two-year study plan, maths track, reading list and thesis code for the M.Sc. in Computer Science at KMUTT's School of Information Technology (start: Semester 2/2026).
 
+> **New here? Open [START_HERE.md](START_HERE.md) first.** It tells you which one file to open this week.
+
 **Thesis:** *Bridging the Label Delay: Label-Free Recalibration of Lightweight Intrusion and Fraud Detectors When Attack Rates Shift.*
 In one line: when attack rates change and true labels are still weeks away, estimate the new rate from the model's own scores and reset the alert threshold, with no new labels.
 
