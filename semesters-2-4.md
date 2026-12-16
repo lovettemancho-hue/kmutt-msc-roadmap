@@ -50,17 +50,22 @@ Ask your advisor early **when the proposal exam and the publication requirement 
 | Nov | Defence | Pass |
 | Dec | Final corrections, submit to the library | Graduated |
 
-**Run in parallel (Canada goal):** Ph.D. applications usually close Dec–Feb. Start contacting supervisors in **Aug–Sep 2028** with your paper and repo, and book IELTS or TEF early.
+**Run in parallel (job path):** apply for jobs in Thailand, plus remote and Canadian roles, from **Sep 2028**. Use your thesis repo and paper as your portfolio. After graduating, the Non-ED Plus visa gives you up to a year in Thailand to find a job (see `ROADMAP.md`, "After graduation").
+
+**Only if you chose a Ph.D. in the Jun–Jul 2028 break:** contact supervisors in **Aug–Sep 2028**; applications usually close Dec–Feb. Book IELTS or TEF early either way: Canada needs a language test on both paths.
 
 ---
 
-## Optional side track (one at a time, only if the thesis is on schedule)
+## Job-path side track (one at a time, only if the thesis is on schedule)
 
-Your long-term direction is cloud security, so add certifications slowly:
+Your direction is cloud security and a job after graduating, so these matter, but add them slowly:
 
-| When | Option |
+| When | What |
 |---|---|
-| Semester 2/2027 | One entry cloud certificate (e.g. AWS Cloud Practitioner or Azure Fundamentals) |
-| Semester 1/2028 | One security certificate (e.g. CompTIA Security+) |
+| Semester 1 | Ask KMUTT International Affairs whether an internship that is part of your course is allowed on your student visa |
+| Jun–Jul 2027 break | One entry cloud certificate (e.g. AWS Cloud Practitioner or Azure Fundamentals) |
+| Semester 3 | An internship if allowed; meet 3 people working in security in Bangkok |
+| Jun–Jul 2028 break | **Decide job or Ph.D.** Update CV, LinkedIn and GitHub |
+| Job-hunt year after graduating | One security certificate (e.g. CompTIA Security+) |
 
-The thesis and a published paper count for more in Ph.D. and Canada applications than extra certificates.
+For jobs, the thesis repo, the paper and real project work (like Haunted Honeypot) count for more than extra certificates.

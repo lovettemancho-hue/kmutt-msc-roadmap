@@ -14,9 +14,9 @@ Thai semesters run roughly **Aug–Dec** (first semester) and **Jan–May** (sec
 | **1 · Semester 1** (KMUTT 2/2026) | Jan – May 2027 | Real data, baselines, calibration, first RQ1 result, proposal draft | Show a real figure that attack rates shift, and one result table | `semester-1/weekly-plan.md` |
 | **2 · Semester 2** (KMUTT 1/2027) | Aug – Dec 2027 | Proposal defence, full RQ1 + RQ2 | Defend your proposal; show the warning signal working (or failing, honestly) | `semesters-2-4.md` |
 | **3 · Semester 3** (KMUTT 2/2027) | Jan – May 2028 | RQ3, cost, ablations, paper submission | Point to a submitted paper | `semesters-2-4.md` |
-| **4 · Semester 4** (KMUTT 1/2028) | Aug – Dec 2028 | Write, defend, graduate. Ph.D. / Canada applications in parallel | Graduate with a public, reproducible repo | `semesters-2-4.md` |
+| **4 · Semester 4** (KMUTT 1/2028) | Aug – Dec 2028 | Write, defend, graduate. Job applications in parallel (Ph.D. optional) | Graduate with a public, reproducible repo and job applications out | `semesters-2-4.md` |
 
-Between semesters (June–July 2027 and June–July 2028) use the break for experiments that need long runs, and for one maths unit you found weak.
+Between semesters (June–July 2027 and June–July 2028) use the break for experiments that need long runs, and for one maths unit you found weak. **Decide job or Ph.D. in the June–July 2028 break.**
 
 ---
 
@@ -35,6 +35,27 @@ Between semesters (June–July 2027 and June–July 2028) use the break for expe
 | Paper submitted | Semester 3 |
 | Full thesis draft | Semester 4, Sep 2028 |
 | Defence | Semester 4, Nov 2028 |
+
+---
+
+## After graduation: a job first, Ph.D. optional
+
+The plan aims at a job after you graduate, in Thailand first, then Canada. A Ph.D. stays open because the thesis, the paper and your advisor's reference serve both paths.
+
+| When | Job path (main) |
+|---|---|
+| Semester 1 | Ask KMUTT International Affairs whether an internship that is part of your course is allowed on your student visa |
+| Jun–Jul 2027 break | One entry cloud certificate (AWS Cloud Practitioner or Azure Fundamentals) |
+| Semester 3 | Internship if allowed; meet 3 people working in security in Bangkok |
+| Jun–Jul 2028 break | Decide job or Ph.D.; update CV, LinkedIn and GitHub |
+| Semester 4 | Apply for jobs in Thailand, plus remote and Canadian roles |
+| After graduating | Non-ED Plus visa: stay up to 1 year to look for a job (it does not allow work). Once hired: Non-B visa + work permit |
+| After 1–2 years of work | Canada via Express Entry (Federal Skilled Worker Program): needs at least 1 year of continuous paid skilled work (abroad counts), your M.Sc. and a language test. A French test can add points |
+
+**Ph.D. path, if you choose it:** contact supervisors in Aug–Sep 2028; applications usually close Dec–Feb.
+
+Visa and immigration rules change often. Check both again in early 2028:
+[Thai Non-ED Plus leaflet](https://image.mfa.go.th/mfa/0/eb9u2bRVs7/VISA/2024/VISA_NON-ED_PLUS/NON-ED_PLUS.pdf) · [IRCC: Express Entry programs](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/works)
 
 ---
 

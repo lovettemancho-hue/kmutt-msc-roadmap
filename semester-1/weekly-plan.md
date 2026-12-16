@@ -12,7 +12,7 @@ Exact dates depend on SIT's own calendar (ask Aphorn at aphorn@sit.kmutt.ac.th).
 
 | Wk | Focus | Tasks | Saturday build / deliverable |
 |---|---|---|---|
-| 1 | **Orientation** | Register, get your student ID and lab access, meet your advisor. ★ Bring the one-page mini thesis (from prep week 4) and ask: "What should my first 8 weeks produce?" | `thesis/notes/advisor-meeting-01.md` with agreed scope |
+| 1 | **Orientation** | Register, get your student ID and lab access, meet your advisor. ★ Bring the one-page mini thesis (from prep week 4) and ask: "What should my first 8 weeks produce?" Also ask International Affairs whether a course internship is allowed on your student visa | `thesis/notes/advisor-meeting-01.md` with agreed scope |
 | 2 | **Literature map** | ★ Add 10 core papers to Zotero (see `reading/reading-list.md`, Tier 2). Read Sommer & Paxson 2010 ("Outside the Closed World") | A table: paper, problem, method, dataset, gap. 10 rows |
 | 3 | **Get the data** | ★ Download corrected CIC-IDS2017 CSVs. Load one day in Pandas. Look at columns, label counts, missing values | `notebooks/s1w03_explore.ipynb` |
 | 4 | **Prove label shift exists** | ★ Attack rate per capture day and per hour. Remove duplicates first and report how many | **Key figure:** attack rate over time. This is the motivation slide of your proposal |

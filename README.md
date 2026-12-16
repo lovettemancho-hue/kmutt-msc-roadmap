@@ -67,10 +67,14 @@ python thesis/code/label_shift_demo.py
 - [ ] W16 Exams + retrospective
 
 ### Semesters 2–4
+- [ ] Internship question asked (semester 1)
+- [ ] Entry cloud certificate (Jun–Jul 2027)
 - [ ] Proposal defended
 - [ ] Full RQ1 + RQ2 results
 - [ ] RQ3 (stretch) results
 - [ ] Paper submitted
+- [ ] Decided: job or Ph.D. (Jun–Jul 2028)
+- [ ] Job applications sent (semester 4)
 - [ ] Thesis draft complete
 - [ ] Defence passed
 
