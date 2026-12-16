@@ -68,4 +68,4 @@ Your direction is cloud security and a job after graduating, so these matter, bu
 | Jun–Jul 2028 break | **Decide job or Ph.D.** Update CV, LinkedIn and GitHub |
 | Job-hunt year after graduating | One security certificate (e.g. CompTIA Security+) |
 
-For jobs, the thesis repo, the paper and real project work (like Haunted Honeypot) count for more than extra certificates.
+For jobs, the thesis repo, the paper and real project work (like Haunted Honeypot) count for more than extra certificates. The portfolio pieces for your two target jobs, and when to build each, are in [`careers/jobs-to-target.md`](careers/jobs-to-target.md).

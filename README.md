@@ -21,6 +21,7 @@ In one line: when attack rates change and true labels are still weeks away, esti
 | [`maths/maths-track.md`](maths/maths-track.md) | 10 maths units, only what the thesis uses, with exercises and simulations |
 | [`reading/reading-list.md`](reading/reading-list.md) | Books, papers and datasets with links, in the order you need them |
 | [`GLOSSARY.md`](GLOSSARY.md) | Every term in plain words |
+| [`careers/jobs-to-target.md`](careers/jobs-to-target.md) | The two jobs to aim for, skills to add, portfolio pieces to build |
 | [`thesis/`](thesis/) | Thesis summary, notes, drafts and code |
 | [`templates/weekly-review.md`](templates/weekly-review.md) | Sunday review sheet |
 | [`progress/log.md`](progress/log.md) | Your weekly log |

@@ -16,6 +16,8 @@ Every week, beside the plan file:
 - [`templates/weekly-review.md`](templates/weekly-review.md): Sunday review, then paste it into [`progress/log.md`](progress/log.md)
 - [`GLOSSARY.md`](GLOSSARY.md): look up words, add new ones, turn them into Anki cards
 
+Once a semester: [`careers/jobs-to-target.md`](careers/jobs-to-target.md), to tick off the portfolio piece for that semester.
+
 ## The weekly loop
 
 1. **Sunday (45 min):** review the week, answer the explain-back questions out loud, plan next week.
