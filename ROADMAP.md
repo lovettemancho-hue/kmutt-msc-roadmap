@@ -59,15 +59,8 @@ Visa and immigration rules change often. Check both again in early 2028:
 
 ---
 
-## Deferral track (if you start in August 2027 instead)
+## Deferral track: start in August 2027
 
-You raised deferring because of funding. If that happens, the extra months become a head start:
+You asked KMUTT to move your start to August 2027. The six months from 13 Jan to 31 Jul 2027 are planned week by week in [`deferral/jan-jul-2027.md`](deferral/jan-jul-2027.md): real data, the first RQ1 result, SQL, a cloud certificate, a detection lab and a proposal draft.
 
-| Months | Do |
-|---|---|
-| Jan – Feb 2027 | Semester 1 weeks 2–4 as self-study: literature map, download data, attack-rate figure |
-| Mar – Apr 2027 | Semester 1 weeks 5–9: baselines, calibration, EM, BBSE, first RQ1 table |
-| May – Jun 2027 | Maths units 5–9; one short write-up of results |
-| Jul 2027 | Travel, settle in, then email your results to your advisor before classes |
-
-Arriving with a working pipeline and one real result puts you a full semester ahead.
+Once KMUTT confirms, every semester date in this repo moves one semester later: semester 1 becomes Aug–Dec 2027 and graduation is about May 2029.

@@ -16,6 +16,7 @@ In one line: when attack rates change and true labels are still weeks away, esti
 | [`ROADMAP.md`](ROADMAP.md) | The whole 2 years on one page, plus the deferral option |
 | [`WEEKLY_RHYTHM.md`](WEEKLY_RHYTHM.md) | Your week: Learn (Mon–Fri) → Build (Sat) → Review (Sun) |
 | [`prep/weeks-01-04.md`](prep/weeks-01-04.md) | **Start here.** Day-by-day plan, 16 Dec 2026 – 12 Jan 2027 |
+| [`deferral/jan-jul-2027.md`](deferral/jan-jul-2027.md) | Six months of self-study before starting in August 2027 |
 | [`semester-1/weekly-plan.md`](semester-1/weekly-plan.md) | 16 weeks of thesis work beside your courses |
 | [`semesters-2-4.md`](semesters-2-4.md) | Month-by-month to graduation |
 | [`maths/maths-track.md`](maths/maths-track.md) | 10 maths units, only what the thesis uses, with exercises and simulations |
@@ -49,7 +50,16 @@ python thesis/code/label_shift_demo.py
 - [ ] W3 · Research skills, 3 papers · build: `w03_reliability.ipynb` + 3 notes
 - [ ] W4 · Mini thesis · build: `w04_mini_thesis.ipynb` + `mini-thesis-v0.md`
 
-### Semester 1 (about Jan – May 2027)
+### Self-study (13 Jan – 31 Jul 2027)
+- [ ] Month 1 · Literature map + attack-rate figure on real data
+- [ ] Month 2 · Baselines, calibration, EM and BBSE on real data; update emailed to Dr. Pornchai
+- [ ] Month 3 · First real RQ1 table + significance tests
+- [ ] Month 4 · RQ2 preview, SQL, cost-based fraud notebook
+- [ ] Month 5 · Cloud certificate + home detection lab
+- [ ] Month 6 · Sigma rules, honeypot detections, first write-up, proposal draft v1
+- [ ] July · CV, LinkedIn, travel
+
+### Semester 1 (Aug – Dec 2027 if the deferral is confirmed; weeks 2–13 done during self-study)
 - [ ] W1 Advisor meeting, scope agreed
 - [ ] W2 Literature map (10 papers)
 - [ ] W3 Data downloaded and explored
